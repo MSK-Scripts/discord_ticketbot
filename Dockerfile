@@ -11,7 +11,7 @@
 # anyway, as a fallback for architectures without a prebuild.
 # =============================================================================
 
-FROM node:24-bookworm-slim AS deps
+FROM node:26-trixie-slim AS deps
 
 WORKDIR /app
 
@@ -27,7 +27,7 @@ COPY package.json package-lock.json ./
 RUN npm ci --omit=dev
 
 
-FROM node:24-bookworm-slim AS runtime
+FROM node:26-trixie-slim AS runtime
 
 LABEL org.opencontainers.image.title="MSK Ticket Bot" \
       org.opencontainers.image.description="Self-hosted Discord ticket bot with HTML transcripts and a web dashboard" \

@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Node 26.** The Docker image is based on `node:26-trixie-slim` and CodeQL
+  analyses on Node 26. `engines` still allows Node 24 and newer.
+
 ## [2.23.0] - 2026-11-05
 
 ### Added
