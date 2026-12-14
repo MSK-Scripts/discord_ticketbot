@@ -28,7 +28,7 @@ What the bot can do, every slash command and every button. Back to the [README](
 | 🔔 User notifications | Optional "Notify me" button, the creator gets a DM when staff replies |
 | 📊 Statistics | Server-wide and per-user stats with `/stats` |
 | 🎮 Dynamic status | Shows the number of open tickets in the bot status |
-| 🌍 Seven languages | English, German, French, Spanish, Portuguese, Polish and Hungarian, for the bot and for the transcript |
+| 🌍 Eight languages | English, German, French, Spanish, Portuguese, Polish, Hungarian and Japanese, for the bot and for the transcript |
 | 🗄️ Flexible database | SQLite out of the box, optional MySQL, MariaDB or PostgreSQL, with a migration script |
 | 🔄 Update notice | Checks GitHub releases on start and posts new versions to the log channel |
 | 🖥️ Web dashboard | Optional browser dashboard: tickets, stats, config editor, bot control, permissions, an end-user portal. See [Dashboard](dashboard-en.md) |

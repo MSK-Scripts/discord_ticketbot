@@ -10,7 +10,7 @@ Ein Syntaxfehler wird mit Zeile, Spalte und einem Zeiger auf die Stelle gemeldet
 |---|---|
 | `showLog` | INFO-Zeilen in der Konsole zeigen (Warnungen und Fehler immer) |
 | `mainColor` | Embed-Farbe und Akzentfarbe des modernen Transkripts, `#rrggbb` |
-| `lang` | Sprache des Bots: `en`, `de`, `fr`, `es`, `pt`, `pl`, `hu` |
+| `lang` | Sprache des Bots: `en`, `de`, `fr`, `es`, `pt`, `pl`, `hu`, `ja` |
 | `transcriptDesign` | `modern` (Standard) oder `classic` |
 | `transcriptLang` | Sprache des Transkripts, dieselben Codes wie `lang`, Rückfall auf Englisch |
 | `openTicketChannelId` | Kanal, in den `/setup` das Panel postet |

@@ -10,7 +10,7 @@ A syntax error is reported with line, column and a pointer to the spot. Placehol
 |---|---|
 | `showLog` | Show INFO lines in the console (warnings and errors always show) |
 | `mainColor` | Embed color and accent color of the modern transcript, `#rrggbb` |
-| `lang` | Bot language: `en`, `de`, `fr`, `es`, `pt`, `pl`, `hu` |
+| `lang` | Bot language: `en`, `de`, `fr`, `es`, `pt`, `pl`, `hu`, `ja` |
 | `transcriptDesign` | `modern` (default) or `classic` |
 | `transcriptLang` | Language of the transcript, same codes as `lang`, falls back to English |
 | `openTicketChannelId` | Channel that `/setup` posts the panel to |
