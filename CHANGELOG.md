@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.24.0] - 2026-12-15
+
 ### Added
 
 - **Japanese.** The bot, its transcripts and the dashboard can now run in
@@ -22,6 +24,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Node 26.** The Docker image is based on `node:26-trixie-slim` and CodeQL
   analyses on Node 26. `engines` still allows Node 24 and newer.
+- **Dependencies updated.** `discord.js` 14.28.1, `better-sqlite3` 13.2.0,
+  `mysql2` 3.26.6, `dotenv` 18.0.10, `sharp` 0.35.6, `express-rate-limit`
+  8.7.6 and `helmet` 9.0.0. Helmet 9 is stricter about its options, which the
+  dashboard's CSP setup already meets.
 
 ## [2.23.0] - 2026-11-05
 
