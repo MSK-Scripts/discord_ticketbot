@@ -26,7 +26,7 @@ const localeName = (id) => (id.startsWith('locale:') ? id.slice('locale:'.length
 // main.json is the English template, not a language you run the bot in.
 const isEditableLocale = (file) => /\.json$/i.test(file) && file !== 'main.json';
 
-const LANG_LABEL = { main: 'Main (MSK Internal)', en: 'English', de: 'German', hu: 'Hungarian', fr: 'French', es: 'Spanish', it: 'Italian', pt: 'Portuguese', nl: 'Dutch', pl: 'Polish', ru: 'Russian', tr: 'Turkish' };
+const LANG_LABEL = { main: 'Main (MSK Internal)', en: 'English', de: 'German', hu: 'Hungarian', fr: 'French', es: 'Spanish', it: 'Italian', pt: 'Portuguese', nl: 'Dutch', pl: 'Polish', ru: 'Russian', tr: 'Turkish', ja: 'Japanese' };
 const langLabel = (code) => LANG_LABEL[code] ?? code;
 
 /** The locale codes a config actually references (bot language + transcript language). */

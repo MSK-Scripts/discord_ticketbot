@@ -1,0 +1,298 @@
+{
+  "buttons": {
+    "openTicket": "チケットを作成",
+    "close": "チケットを閉じる",
+    "closeEmoji": "🔒",
+    "claim": "担当する",
+    "claimEmoji": "🙋",
+    "unclaim": "担当を外れる",
+    "unclaimEmoji": "🙌",
+    "move": "移動",
+    "moveEmoji": "🔀",
+    "delete": "チケットを削除",
+    "deleteEmoji": "🗑️",
+    "reopen": "再オープン",
+    "reopenEmoji": "♻️",
+    "transcript": "トランスクリプト",
+    "transcriptEmoji": "📄",
+    "deleteConfirm": "はい、削除します",
+    "deleteCancel": "キャンセル",
+    "notifyOn": "通知オン",
+    "notifyOff": "スタッフが返信したら通知する"
+  },
+  "embeds": {
+    "panel": {
+      "title": "サポートチケット",
+      "description": "下のボタンを押すとチケットを作成できます。\nスタッフができるだけ早く対応します。",
+      "footer": "© MSK Scripts • msk-scripts.de/ticketbot"
+    },
+    "ticketOpened": {
+      "title": "チケットを作成しました",
+      "description": "{user} さん、チケットを作成していただきありがとうございます。\nまもなくスタッフが対応します。\n\n**種類:** {type}\n**優先度:** {priority}"
+    },
+    "ticketClosed": {
+      "title": "チケットをクローズしました",
+      "description": "{closer} がこのチケットをクローズしました。\n**理由:** {reason}"
+    },
+    "ticketClosedDM": {
+      "title": "チケットがクローズされました",
+      "description": "あなたのチケット **#{count}**（{type}）は {closer} によってクローズされました。\n**理由:** {reason}",
+      "transcript": "トランスクリプト",
+      "transcriptLink": "開く"
+    },
+    "ticketReopened": {
+      "title": "チケットを再オープンしました",
+      "description": "{reopener} がこのチケットを再オープンしました。"
+    },
+    "ticketLog": {
+      "title": "チケット #{count} をクローズしました",
+      "transcriptLink": "開く",
+      "fields": {
+        "type": "種類",
+        "creator": "作成者",
+        "closer": "クローズした人",
+        "claimed": "担当者",
+        "reason": "理由",
+        "duration": "対応時間",
+        "messages": "メッセージ数",
+        "transcript": "トランスクリプト"
+      }
+    },
+    "ratingRequest": {
+      "title": "サポートはいかがでしたか？",
+      "description": "チケット **#{count}** のサポートについて評価をお願いします。\nいただいたご意見は改善に役立てます。"
+    },
+    "stats": {
+      "title": "📊 チケット統計",
+      "fields": {
+        "totalTickets": "チケット総数",
+        "openTickets": "オープン",
+        "closedTickets": "クローズ済み",
+        "avgRating": "平均評価",
+        "avgDuration": "平均対応時間",
+        "topStaff": "トップスタッフ"
+      }
+    },
+    "userStats": {
+      "title": "📊 統計 — {user}",
+      "userSection": "**👤 ユーザーとして**",
+      "opened": "🎫 作成したチケット",
+      "openNow": "🟢 現在オープン中",
+      "closedAsCreator": "🔴 クローズ済み",
+      "favoriteType": "🏷️ 最も多い種類",
+      "avgRatingGiven": "⭐ つけた評価の平均",
+      "staffSection": "**🛡️ スタッフとして**",
+      "closedAsStaff": "🔒 クローズしたチケット",
+      "claimed": "🙋 担当したチケット",
+      "avgRatingReceived": "⭐ 受けた評価の平均"
+    },
+    "notifyOptIn": {
+      "description": "🔕 スタッフがチケットに返信したときに **DM で通知** を受け取りたい場合は、下のボタンを押してください。"
+    },
+    "moved": {
+      "description": "🔀 {user} がチケットを **{from}** から **{to}** に移動しました。"
+    },
+    "locked": {
+      "description": "🔒 {user} が **チケットをロックしました**",
+      "withReason": "🔒 {user} が **チケットをロックしました**\n**理由:** {reason}"
+    },
+    "unlocked": {
+      "description": "🔓 {user} が **チケットのロックを解除しました**"
+    },
+    "staffNotes": {
+      "title": "📝 スタッフメモ — チケット #{count}",
+      "footer": "{total} 件中 {shown} 件のメモを表示"
+    },
+    "blacklistList": {
+      "title": "🚫 チケットのブラックリスト",
+      "footer": "{count} 件"
+    },
+    "snippetList": {
+      "title": "📋 利用できるスニペット",
+      "footer": "利用できるスニペット: {count} 件"
+    },
+    "ratingReceived": {
+      "title": "✅ 評価を受け付けました",
+      "description": "ご意見ありがとうございます！ 評価は **{label}** です。"
+    },
+    "ratingPost": {
+      "title": "⭐ 新しい評価 — チケット #{count}",
+      "userField": "ユーザー",
+      "ratingField": "評価",
+      "categoryField": "カテゴリ"
+    },
+    "updateAvailable": {
+      "title": "🚀 アップデートがあります",
+      "description": "チケットボットの新しいバージョンが GitHub で公開されています。",
+      "currentField": "現在",
+      "latestField": "最新",
+      "howToField": "アップデート方法",
+      "howToValue": "セルフホスト: `git pull && npm install` を実行してから、ボットを再起動してください。\nホスティング版: ダッシュボードの「アップデート」ボタンを使用してください。"
+    },
+    "broadcast": {
+      "author": "📢 お知らせ — {user}",
+      "plain": "📢 **お知らせ:** {message}"
+    },
+    "autoClosePaused": {
+      "description": "⏸️ {user} が **自動クローズを一時停止しました**。再開するまで、このチケットは無操作による自動クローズや催促の対象になりません。"
+    },
+    "autoCloseResumed": {
+      "description": "▶️ {user} が **自動クローズを再開しました**。通常の無操作ルールが再び適用されます。"
+    }
+  },
+  "modals": {
+    "closeReason": {
+      "title": "チケットを閉じる",
+      "label": "クローズの理由",
+      "placeholder": "このチケットを閉じる理由を入力してください。"
+    },
+    "openTicket": {
+      "title": "チケットを作成",
+      "label": "お問い合わせの内容",
+      "placeholder": "問題の内容を簡単に説明してください。"
+    },
+    "rateComment": {
+      "title": "チケットを評価",
+      "label": "コメント（任意）",
+      "placeholder": "評価に付け加えたいことはありますか？"
+    },
+    "feedbackComment": {
+      "title": "フィードバックにコメント",
+      "label": "コメント",
+      "placeholder": "このフィードバックへの返信を入力してください..."
+    }
+  },
+  "menus": {
+    "ticketType": "チケットの種類を選択",
+    "moveTarget": "新しいチケットの種類を選択..."
+  },
+  "messages": {
+    "ticketCreated": "✅ チケットを作成しました: {channel}",
+    "ticketAlreadyClosed": "❌ このチケットはすでにクローズされています。",
+    "ticketAlreadyClaimed": "❌ このチケットはすでに {user} が担当しています。",
+    "ticketClaimed": "🙋 {user} がチケットを担当します。",
+    "ticketUnclaimed": "🙌 {user} がチケットの担当を外れました。",
+    "topicUpdateWarning": "\n> ⚠️ *チャンネルトピックはまもなく更新されます。Discord ではトピックの変更が 10 分間に 2 回までと制限されているため、反映に少し時間がかかることがあります。*",
+    "ticketRenamed": "✏️ チケット名を **{name}** に変更しました。",
+    "ticketMoved": "🔀 {user} がチケットを **{type}** に移動しました。",
+    "ticketLimitReached": "❌ 同時に作成できるチケットは **{limit}** 件までです。",
+    "ticketOpenInProgress": "⏳ チケットをすでに作成中です。しばらくお待ちください。",
+    "blacklisted": "❌ ブラックリストに登録されているため、チケットを作成できません。",
+    "cannotCreateTickets": "❌ チケットを作成する権限がありません。",
+    "noPermission": "❌ この操作を行う権限がありません。",
+    "notATicket": "❌ このチャンネルはチケットではありません。",
+    "onlyStaff": "❌ この操作はスタッフのみ実行できます。",
+    "userAdded": "✅ {user} をチケットに追加しました。",
+    "userRemoved": "✅ {user} をチケットから削除しました。",
+    "priorityChanged": "🔔 優先度を **{priority}** に設定しました。",
+    "noteAdded": "📝 スタッフメモを追加しました。",
+    "transcriptCreated": "📄 トランスクリプトを作成しました。",
+    "generatingTranscript": "⏳ トランスクリプトを作成しています...",
+    "autoCloseWarning": "⚠️ 無操作のため、このチケットは **{hours}** 時間後に自動でクローズされます。",
+    "blacklistAdded": "✅ {user} をブラックリストに追加しました。",
+    "blacklistRemoved": "✅ {user} をブラックリストから削除しました。",
+    "blacklistAlreadyAdded": "❌ {user} はすでにブラックリストに登録されています。",
+    "blacklistNotFound": "❌ {user} はブラックリストに登録されていません。",
+    "configError": "⚠️ 設定エラーが発生しました。ボットの管理者に連絡してください。",
+    "snippet_not_in_ticket": "❌ このコマンドはオープン中のチケット内でのみ使用できます。",
+    "snippet_list_empty": "ℹ️ スニペットはまだ設定されていません。\n`config/snippets.example.jsonc` を `config/snippets.jsonc` にコピーして編集してください。",
+    "snippet_not_found": "❌ スニペット **{name}** が見つかりません。`/snippet list` で一覧を確認してください。",
+    "snippet_sent": "✅ スニペット **{name}** を送信しました。",
+    "ticketLocked": "🔒 このチケットはロックされています。スタッフがロックを解除するまでメッセージを送信できません。",
+    "ticketUnlocked": "🔓 このチケットのロックが解除されました。メッセージを送信できるようになりました。",
+    "broadcastSent": "✅ **{count}** 件のチケットにお知らせを送信しました。",
+    "internalError": "❌ 内部エラーが発生しました。",
+    "channelNotFound": "❌ チャンネルが見つかりません。",
+    "unknownTicketType": "❌ 不明なチケットの種類です。",
+    "noAccessToType": "❌ この種類のチケットを利用する権限がありません。",
+    "requiredRoleMissing": "❌ このカテゴリは特定のロールを持つメンバーのみ利用できます。",
+    "ticketCreateFailed": "❌ チケットを作成できませんでした。もう一度お試しください。",
+    "renameEmpty": "❌ 名前に使用できる文字が含まれていません（使用できるのは英字・数字・ハイフンのみです）。",
+    "notClaimed": "❌ このチケットは担当者がいません。",
+    "alreadyThisType": "❌ このチケットはすでにこの種類です。",
+    "noOtherTypes": "❌ 移動先にできる他のチケットの種類がありません。",
+    "blacklistEmpty": "✅ ブラックリストは空です。",
+    "notesEmpty": "📝 このチケットにメモはありません。",
+    "notInvalidRating": "❌ 無効な評価です。",
+    "ratingRefNotFound": "❌ チケットの参照が見つかりません。",
+    "alreadyRated": "✅ このチケットはすでに評価済みです。",
+    "onlyCreatorCanRate": "❌ このチケットを評価できるのは作成者のみです。",
+    "onlyCreatorNotify": "❌ 通知の切り替えができるのはチケットの作成者のみです。",
+    "deletingChannel": "🗑️ チャンネルを削除しています...",
+    "deleteCancelled": "✅ 削除をキャンセルしました。",
+    "deleteConfirmPrompt": "⚠️ **本当によろしいですか？** チケットのチャンネルは完全に削除されます。",
+    "closingTicket": "⏳ **チケットをクローズしています。** トランスクリプトを作成していますので、しばらくお待ちください...",
+    "reopeningTicket": "♻️ **チケットを再オープンしています...**",
+    "ticketNotClosed": "❌ このチケットはクローズされていません。",
+    "reopenDisabled": "❌ このサーバーではチケットの再オープンが無効になっています。",
+    "selectCategory": "🎫 カテゴリを選択してください:",
+    "alreadyLocked": "❌ このチケットはすでにロックされています。",
+    "notLocked": "❌ このチケットはロックされていません。",
+    "selectMoveTarget": "🔀 チケットをどこに移動しますか？",
+    "movingTo": "⏳ **{type}** に移動しています...",
+    "movedTo": "✅ チケットを **{type}** に移動しました。",
+    "transcriptFailed": "❌ トランスクリプトの作成に失敗しました。",
+    "priorityAlreadySet": "ℹ️ 優先度はすでに **{priority}** です。",
+    "selectMoveTargetCurrent": "🔀 **チケットを移動**（現在: **{type}**）\nチケットをどこに移動しますか？",
+    "autoCloseReason": "無操作のため自動クローズしました",
+    "deleteReason": "{user} がチケットを削除しました",
+    "staffReminderTitle": "⏰ **{hours} 時間、スタッフの返信がありません。**",
+    "staffReminderBody": "チケット <#{channel}>（種類: **{type}**、優先度: **{priority}**）が返信を待っています。",
+    "staffReplyTitle": "🔔 チケットにスタッフが返信しました！",
+    "staffReplyBody": "**{type}** のチケットにスタッフが返信しました。\n\n[🔗 チケットを開く]({link})",
+    "broadcastNoTickets": "ℹ️ オープン中のチケットはありません。",
+    "broadcastResult": "✅ **{sent}** 件のチケットにお知らせを送信しました。",
+    "broadcastResultFailed": "✅ **{sent}** 件のチケットにお知らせを送信しました。*（{failed} 件のチャンネルで失敗）*",
+    "panelChannelNotFound": "❌ チャンネル `{channel}` が見つかりません。設定の `openTicketChannelId` を確認してください。",
+    "panelSent": "✅ チケットパネルを <#{channel}> に送信しました。",
+    "panelSendFailed": "❌ パネルを送信できませんでした。ボットの権限は正しく設定されていますか？",
+    "noReasonGiven": "理由の記載なし",
+    "userAddFailed": "❌ ユーザーを追加できませんでした。",
+    "userRemoveFailed": "❌ ユーザーを削除できませんでした。",
+    "cannotRemoveCreator": "❌ チケットの作成者は削除できません。",
+    "autoCloseAlreadyPaused": "❌ このチケットの自動クローズはすでに一時停止中です。",
+    "autoCloseNotPaused": "❌ このチケットの自動クローズは一時停止されていません。",
+    "feedbackNotARating": "❌ このメッセージは評価チャンネルの評価投稿ではありません。",
+    "feedbackCommentNoPermission": "❌ フィードバックにコメントする権限がありません。",
+    "feedbackCommentEmpty": "❌ コメントを空にすることはできません。",
+    "feedbackCommentFull": "❌ この評価のコメントはすでに上限数に達しています。",
+    "feedbackCommentFailed": "❌ 評価メッセージを更新できませんでした。",
+    "feedbackCommentSaved": "✅ コメントを追加しました。",
+    "orphanedTicketReason": "チケットのチャンネルが存在しなくなりました"
+  },
+  "priorities": {
+    "low": "🟢 低",
+    "medium": "🟡 中",
+    "high": "🟠 高",
+    "urgent": "🔴 緊急"
+  },
+  "ratings": {
+    "1": "⭐ とても悪い",
+    "2": "⭐⭐ 悪い",
+    "3": "⭐⭐⭐ 普通",
+    "4": "⭐⭐⭐⭐ 良い",
+    "5": "⭐⭐⭐⭐⭐ とても良い",
+    "commentField": "💬 コメント",
+    "staffCommentField": "💬 チームからのコメント（{user}）"
+  },
+  "transcript": {
+    "dateLocale": "ja-JP",
+    "eyebrow": "チケットのトランスクリプト",
+    "ticket": "チケット",
+    "conversation": "やり取り",
+    "type": "種類",
+    "createdBy": "作成者",
+    "createdOn": "作成日時",
+    "closedOn": "クローズ日時",
+    "closedBy": "クローズした人",
+    "claimedBy": "担当者",
+    "priority": "優先度",
+    "messages": "メッセージ数",
+    "closeReason": "クローズの理由",
+    "empty": "このチケットにメッセージはありません",
+    "generatedOn": "生成日時",
+    "copy": "コピー",
+    "copied": "コピーしました！",
+    "report": "内容を報告"
+  }
+}

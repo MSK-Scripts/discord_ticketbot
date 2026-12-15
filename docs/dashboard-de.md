@@ -29,7 +29,7 @@ aktivierst, ändert sich an deinem Bot nichts.
 ## Sprache
 
 Das Dashboard gibt es auf **Englisch, Deutsch, Französisch, Spanisch,
-Portugiesisch, Polnisch und Ungarisch**. Die Auswahl steckt im Kontomenü oben
+Portugiesisch, Polnisch, Ungarisch und Japanisch**. Die Auswahl steckt im Kontomenü oben
 rechts (dein Avatar und Name), direkt über "Abmelden". Vor der Anmeldung steht
 sie unter dem Anmelde-Button.
 

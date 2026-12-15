@@ -28,7 +28,7 @@ Was der Bot kann, alle Slash-Befehle und alle Buttons. Zurück zur [README](../R
 | 🔔 Benachrichtigungen | Optionaler Button „Notify me“, der Ersteller bekommt eine DM, wenn das Team antwortet |
 | 📊 Statistiken | Für den Server und pro Nutzer mit `/stats` |
 | 🎮 Dynamischer Status | Zeigt die Zahl offener Tickets im Bot-Status |
-| 🌍 Sieben Sprachen | Englisch, Deutsch, Französisch, Spanisch, Portugiesisch, Polnisch und Ungarisch, für den Bot und das Transkript |
+| 🌍 Acht Sprachen | Englisch, Deutsch, Französisch, Spanisch, Portugiesisch, Polnisch, Ungarisch und Japanisch, für den Bot und das Transkript |
 | 🗄️ Flexible Datenbank | SQLite ohne Einrichtung, optional MySQL, MariaDB oder PostgreSQL, mit Migrationsskript |
 | 🔄 Update-Hinweis | Prüft beim Start die GitHub-Releases und meldet neue Versionen im Log-Kanal |
 | 🖥️ Web-Dashboard | Optionales Browser-Dashboard: Tickets, Statistiken, Config-Editor, Bot-Steuerung, Rechte und ein Portal für Endnutzer. Siehe [Dashboard](dashboard-de.md) |

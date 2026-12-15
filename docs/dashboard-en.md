@@ -29,7 +29,7 @@ nothing about your bot changes.
 ## Language
 
 The dashboard is available in **English, German, French, Spanish, Portuguese,
-Polish and Hungarian**. The selector is in the account menu at the top right
+Polish, Hungarian and Japanese**. The selector is in the account menu at the top right
 (your avatar and name), above "Sign out". Before signing in it sits below the
 sign-in button.
 
