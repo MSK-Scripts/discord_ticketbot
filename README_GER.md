@@ -11,7 +11,7 @@
 [![Docker](https://img.shields.io/badge/Docker-ghcr.io-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/MSK-Scripts/discord_ticketbot/pkgs/container/discord_ticketbot)
 [![Dokumentation](https://img.shields.io/badge/Docs-docu.msk--scripts.de-5eb131?style=flat-square)](https://docu.msk-scripts.de/discord/discord_ticketbot/getting-started/)
 
-**Selbst gehosteter Discord-Ticket-Bot mit HTML-Transkripten, Web-Dashboard und 7 Sprachen.**
+**Selbst gehosteter Discord-Ticket-Bot mit HTML-Transkripten, Web-Dashboard und 8 Sprachen.**
 
 [English](README.md) · Deutsch · [Website](https://www.msk-scripts.de/ticketbot)
 

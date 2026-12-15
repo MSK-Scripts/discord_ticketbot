@@ -11,6 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Japanese.** The bot, its transcripts and the dashboard can now run in
+  Japanese (`ja`). A native speaker hasn't checked the translation yet, so
+  corrections are welcome. Thanks to @rogervokma-stack
+  ([#64](https://github.com/MSK-Scripts/discord_ticketbot/pull/64)).
+
 ### Changed
 
 - **Node 26.** The Docker image is based on `node:26-trixie-slim` and CodeQL
