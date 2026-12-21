@@ -51,6 +51,7 @@ yarn-error.log*
 *.swo
 .claude/
 CLAUDE.md
+AGENTS.md
 TODO.md
 
 # OS
